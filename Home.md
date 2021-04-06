@@ -24,3 +24,10 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
   - Steven E. Wheeler, “Homodesmotic reactions for thermochemistry”, *WIREs Comput. Mol. Sci.* **2**, 204-220 (2012). DOI: [10.1002/wcms.72](https://doi.org/10.1002/wcms.72)
   - Steven E. Wheeler, Kendall N. Houk, Paul v. R. Schleyer, and Wesley D. Allen, “A hierarchy of homodesmotic reactions for thermochemistry”, J. Am. Chem. Soc. 131, 2547-2560 (2009). DOI: [10.1021/ja805843n](https://doi.org/10.1021/ja805843n)
   - Wei Deng, James R. Cheeseman, and Michael J. Frisch, “Calculation of nuclear spin-spin coupling constants of molecules with first and second row atoms in study of basis set dependence”, J. Chem. Theory Comput. 2, 1028-1037 (2006). DOI: [10.1021/ct600110u](https://doi.org/10.1021/ct600110u)
+
+
+## April 6, 2021 | Scribe: TBD
+  - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices”, *J. Comput. Phys.* **17**, 87–94 (1975).
+  - J. B. Foresman, M. Head-Gordon, J. A. Pople, and M. J. Frisch, "Toward a systematic molecular orbital theory for excited states”, *J. Phys. Chem.* **96**, 135–149 (1992). DOI:
+  - M. Head-Gordon, J. A. Pople, and M. J. Frisch, "MP2 Energy Evaluation by Direct Methods." *Chem. Phys. Lett.* **153**, 503–506 (1988).
+  - M. J. Frisch, M. Head-Gordon, and J. A. Pople, "A Direct MP2 Gradient Method”, *Chem, Phys. Lett.* **166**, 275–280 (1990).
