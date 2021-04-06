@@ -28,6 +28,6 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
 
 ## April 6, 2021 | Scribe: TBD
   - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices”, *J. Comput. Phys.* **17**, 87–94 (1975). [[ Wiki Page | The-iterative-calculation-of-a-few-of-the-lowest-eigenvalues-and-corresponding-eigenvectors-of-large-real-symmetric-matrices ]]
-  - J. B. Foresman, M. Head-Gordon, J. A. Pople, and M. J. Frisch, "Toward a systematic molecular orbital theory for excited states”, *J. Phys. Chem.* **96**, 135–149 (1992). DOI: [[ Wiki Page | Toward-a-systematic-molecular-orbital-theory-for-excited-state ]]
+  - J. B. Foresman, M. Head-Gordon, J. A. Pople, and M. J. Frisch, "Toward a systematic molecular orbital theory for excited states”, *J. Phys. Chem.* **96**, 135–149 (1992). DOI: [[ Wiki Page | Toward-a-systematic-molecular-orbital-theory-for-excited-states ]]
   - M. Head-Gordon, J. A. Pople, and M. J. Frisch, "MP2 Energy Evaluation by Direct Methods." *Chem. Phys. Lett.* **153**, 503–506 (1988). [[ Wiki Page | MP2-Energy-Evaluation-by-Direct-Methods ]]
   - M. J. Frisch, M. Head-Gordon, and J. A. Pople, "A Direct MP2 Gradient Method”, *Chem, Phys. Lett.* **166**, 275–280 (1990). [[ Wiki Page | A-Direct-MP2-Gradient-Method ]]
