@@ -12,7 +12,7 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
 
 ## February 9, 2021 | Scribe: TBD
   - J. Martin, J. Baker, and P. Pulay,"Comments on the molecular geometry of ferrocene: The dangers of using quantum chemistry programs as black boxes", _J. Comp. Chem._ __30__, 881-883 (2009). DOI: [10.1002/jcc.21106](https://doi.org/10.1002/jcc.21106). Chem 225 [[ Wiki Page | Comments-on-the-molecular-geometry-of-ferrocene:-The-dangers-of-using-quantum-chemistry-programs-as-black-boxes ]]
-    - __Lead Presenter: TBD
+    - __Lead Presenter: TBD__
 
 ## February 16, 2021 | Scribe: TBD
   - J. Almlöf, K. Faegri, and K. Korsell, "Principles for a direct SCF approach to LCAO-MO ab initio calculations", _J. Comput. Chem._ __3__, 385–399 (1982). DOI:  [10.1002/jcc.540030314](http://doi.org/10.1002/jcc.540030314). Chem 225 [[ Wiki Page | Principles-for-a-direct-SCF-approach-to-LCAO–MO-ab‐initio-calculations-(1982) ]]
@@ -27,7 +27,7 @@ This Wiki provides a set of summaries for a selection of quantum chemistry (and 
 
 
 ## April 6, 2021 | Scribe: TBD
-  - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices”, *J. Comput. Phys.* **17**, 87–94 (1975).
-  - J. B. Foresman, M. Head-Gordon, J. A. Pople, and M. J. Frisch, "Toward a systematic molecular orbital theory for excited states”, *J. Phys. Chem.* **96**, 135–149 (1992). DOI:
-  - M. Head-Gordon, J. A. Pople, and M. J. Frisch, "MP2 Energy Evaluation by Direct Methods." *Chem. Phys. Lett.* **153**, 503–506 (1988).
-  - M. J. Frisch, M. Head-Gordon, and J. A. Pople, "A Direct MP2 Gradient Method”, *Chem, Phys. Lett.* **166**, 275–280 (1990).
+  - E. R. Davidson, "The iterative calculation of a few of the lowest eigenvalues and corresponding eigenvectors of large real-symmetric matrices”, *J. Comput. Phys.* **17**, 87–94 (1975). [[ Wiki Page | The-iterative-calculation-of-a-few-of-the-lowest-eigenvalues-and-corresponding-eigenvectors-of-large-real-symmetric-matrices ]]
+  - J. B. Foresman, M. Head-Gordon, J. A. Pople, and M. J. Frisch, "Toward a systematic molecular orbital theory for excited states”, *J. Phys. Chem.* **96**, 135–149 (1992). DOI: [[ Wiki Page | Toward-a-systematic-molecular-orbital-theory-for-excited-state ]]
+  - M. Head-Gordon, J. A. Pople, and M. J. Frisch, "MP2 Energy Evaluation by Direct Methods." *Chem. Phys. Lett.* **153**, 503–506 (1988). [[ Wiki Page | MP2-Energy-Evaluation-by-Direct-Methods ]]
+  - M. J. Frisch, M. Head-Gordon, and J. A. Pople, "A Direct MP2 Gradient Method”, *Chem, Phys. Lett.* **166**, 275–280 (1990). [[ Wiki Page | A-Direct-MP2-Gradient-Method ]]
